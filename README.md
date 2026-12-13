@@ -167,10 +167,10 @@ Gratis y sin anuncios, igual que esta.
 <sub><a href="https://github.com/alessio034/ciscoszip-releases/releases/latest/download/CiscosZipSetup.exe">Descargar para Windows</a> · <a href="https://alessio034.github.io/ciscoszip-releases/">Página web</a></sub>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/alessio034/pdf-lite-releases"><img src="https://raw.githubusercontent.com/alessio034/pdf-lite-releases/main/capturas/logo.svg" width="64" alt="PDF Lite"></a><br>
-<b><a href="https://github.com/alessio034/pdf-lite-releases">PDF Lite</a></b><br>
+<a href="https://alessio034.github.io/pdf-lite-releases/"><img src="https://raw.githubusercontent.com/alessio034/pdf-lite-releases/main/capturas/logo.svg" width="64" alt="PDF Lite"></a><br>
+<b><a href="https://alessio034.github.io/pdf-lite-releases/">PDF Lite</a></b><br>
 <sub>Visor y herramientas de PDF para Windows: comentar, firmar, convertir, organizar e imprimir.</sub><br>
-<sub><a href="https://github.com/alessio034/pdf-lite-releases/releases/latest/download/PDFLiteSetup.exe">Descargar para Windows</a> · <a href="https://github.com/alessio034/pdf-lite-releases">Ver en GitHub</a></sub>
+<sub><a href="https://github.com/alessio034/pdf-lite-releases/releases/latest/download/PDFLiteSetup.exe">Descargar para Windows</a> · <a href="https://alessio034.github.io/pdf-lite-releases/">Página web</a></sub>
 </td>
 </tr>
 </table>
