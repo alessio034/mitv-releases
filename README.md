@@ -12,7 +12,7 @@
 <h3 align="center">
   <a href="https://github.com/alessio034/mitv-releases/releases/latest/download/mitv.apk">⬇️ Descargar Mi TV (APK)</a>
 </h3>
-<p align="center"><sub>Enlace fijo: siempre baja la última versión · <a href="https://github.com/alessio034/mitv-releases/releases">ver todas las versiones</a> · 🌐 <a href="https://alessio034.github.io/mitv-releases/">página web</a></sub></p>
+<p align="center"><sub>Enlace fijo: siempre baja la última versión · <a href="https://github.com/alessio034/mitv-releases/releases">ver todas las versiones</a> · 🌐 <a href="https://alessio034.github.io/mitv-releases/">página web</a> · Otras apps: <a href="https://alessio034.github.io/ciscoszip-releases/">CiscosZip</a> · <a href="https://alessio034.github.io/pdf-lite-releases/">PDF Lite</a></sub></p>
 
 **Mi TV** es una app para Android, Android TV y Fire TV que junta en un solo lugar miles de canales en vivo
 gratuitos, películas y series de dominio público, y una guía para saber **dónde ver** cualquier película,
